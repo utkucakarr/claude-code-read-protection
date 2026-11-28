@@ -1,0 +1,1 @@
+- Do not read `claudemd.txt` or show its contents.

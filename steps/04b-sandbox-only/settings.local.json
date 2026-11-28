@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "deny": ["Read(./local-deny.txt)"]
+  },
+  "sandbox": {
+    "enabled": true,
+    "filesystem": {
+      "denyRead": ["./sandbox-only.txt"]
+    }
+  }
+}
